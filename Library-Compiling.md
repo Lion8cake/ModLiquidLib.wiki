@@ -16,7 +16,8 @@ This shows how to turn the code in this Github repository into a .tmod file that
 
 When compiling the mod, you'll need to download all the code to be able to turn it into a working mod. There are two methods of downloading the source code onto your pc.
 
-For players or mod developers looking to use this mod alongside another, the source can be downloaded from the Github website itself.
+#### For players or mod developers looking to use this mod alongside another, 
+the source can be downloaded from the Github website itself.
 
 Firstly, go to the main '``<> Code``' page at https://github.com/Lion8cake/ModLiquidLib
 
@@ -37,3 +38,10 @@ or
 
 Keep in mind for some tmodloader betas/previews or if you have these files somewhere else, you should paste this folder in that directory.
 If the ``ModSources`` folder does not exist, create a new folder with that name.
+
+Once pasted in rename the folder from ``ModLiquidLib-main`` to ``ModLiquidLib`` (This is so that the folder is correctly identifiable by visual studio).
+
+Lastly, make sure that there is no additional extra folders between ``ModSources`` and the ``ModLiquidLib`` folder containing the (.cs/c#) code files. If you directly extract the ModLiquidLib zip folder, then there will be an extra folder inside. (For example: ``ModSources/ModLiquidLib/ModLiquidLib`` isn't wanted, we want ``ModSources/ModLiquidLib``) 
+
+#### For mod developers looking to contribute to ModLiquid Library,
+the source should be downloaded from your own forked version of this github repository. This will allow you to make edits to your own personal copy of ModLiquidLib and then be able to Pull Request those changes to this github page.
